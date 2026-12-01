@@ -170,7 +170,16 @@ pip install -e ".[dev]"
 pytest -q
 ```
 
-GitHub Actions runs Ruff, mypy, and the test suite on Python 3.10–3.13.
+```bash
+ruff check slo_toolkit tests
+mypy
+```
+
+GitHub Actions (`.github/workflows/ci.yml`) runs Ruff and mypy on Python 3.12, and the test suite on Python
+3.10–3.13, for every push to `main` and every pull request.
+
+Dependabot (`.github/dependabot.yml`) checks pip and GitHub Actions weekly and waits 7 days after a release
+before proposing it (`cooldown`).
 
 ## License
 
