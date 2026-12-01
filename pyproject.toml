@@ -13,7 +13,7 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=7",
+    "pytest>=9.2.0",
     "pytest-cov",
     "hypothesis>=6",
     "ruff>=0.6",
