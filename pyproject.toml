@@ -16,7 +16,7 @@ dev = [
     "pytest>=9.2.0",
     "pytest-cov",
     "hypothesis>=6.168.5",
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
     "mypy>=2.4.1",
 ]
 
